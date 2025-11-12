@@ -1,0 +1,13 @@
+{
+  "🔄 Orchestrator": "It seems like there was an attempt to provide input, but the content \"sdds\" doesn't form a coherent question or task. Could you please provide more context or clarify your request? I'm here to assist with any questions or tasks related to the Advanced Multi-Agent AI Framework or general inquiries.",
+  "🔨 Worker": "Error generating response for 🔨 Worker",
+  "💻 Code": "It seems like you might have accidentally sent an incomplete message. Could you please provide more context or clarify what you need help with? I'll do my best to assist you with any questions or tasks related to coding, implementation, refactoring, or optimization.",
+  "👁️ Reviewer": "It seems like you might have accidentally sent an incomplete message. As a Reviewer agent, I'm here to evaluate changes for correctness, security, performance, and style, and provide precise, structured approvals or rejections.\n\nCould you please provide more context or clarify what you would like me to review? I'll be happy to assist you according to the guidelines and contracts outlined in the Advanced Multi-Agent AI Framework.",
+  "🏛️ Architect": "Error generating response for 🏛️ Architect",
+  "📋 Planner": "Error generating response for 📋 Planner",
+  "❓ Ask": "It seems like you might have accidentally sent an incomplete message. Could you please provide more context or clarify what you would like to discuss or ask? I'm here to help with any questions or information you need related to the Advanced Multi-Agent AI Framework or any other topic.",
+  "🐛 Debug": "Error generating response for 🐛 Debug",
+  "📁 Memory": "It seems like you might have accidentally sent an incomplete message. As the Memory Agent, I'm here to help organize artifacts, decisions, and references. Could you please provide more context or clarify what you need assistance with? I'll do my best to help.",
+  "🔎 Deep Research": "It seems like there might have been a misunderstanding or a miscommunication. You've entered \"sdds,\" which doesn't provide a clear question or topic for discussion. \n\nIf you have a specific research question, topic, or area of investigation you'd like to explore, please provide more details. I'm here to assist with performing multi-source, multi-step research and producing rigorous, referenced reports. Let's get started!",
+  "🔬 Deep Scope": "Error generating response for 🔬 Deep Scope"
+}

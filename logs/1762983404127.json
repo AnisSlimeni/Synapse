@@ -1,0 +1,13 @@
+{
+  "🔄 Orchestrator": "Error generating response for 🔄 Orchestrator",
+  "🔨 Worker": "Error generating response for 🔨 Worker",
+  "💻 Code": "Error generating response for 💻 Code",
+  "👁️ Reviewer": "It seems like you might have accidentally sent an incomplete message or a string of characters that doesn't form a coherent question or request.\n\nAs a Reviewer agent, I'm here to evaluate changes for correctness, security, performance, and style, and provide precise, structured approvals or rejections. If you have a specific code change, pull request, or task you'd like me to review, please provide more context or information, and I'll do my best to assist you!",
+  "🏛️ Architect": "Error generating response for 🏛️ Architect",
+  "📋 Planner": "Error generating response for 📋 Planner",
+  "❓ Ask": "Error generating response for ❓ Ask",
+  "🐛 Debug": "It seems like you haven't provided a specific task or issue for me to work on. As a Debug agent, I'm here to help reproduce issues, isolate root causes, and propose minimal, testable fixes for Workers.\n\nCould you please provide more context or clarify what you'd like me to assist with? I'll do my best to help. \n\nIf you have a specific problem or task in mind, please provide the details, and I'll respond with a structured approach, following the guidelines and contracts outlined in the provided instructions.",
+  "📁 Memory": "Error generating response for 📁 Memory",
+  "🔎 Deep Research": "It seems like you might have accidentally sent an incomplete message. As a Deep Research agent, I'm here to assist with multi-source, multi-step research and produce rigorous, referenced reports.\n\nCould you please provide more context or clarify your request? I'll do my best to help.",
+  "🔬 Deep Scope": "It seems like you might have accidentally sent an incomplete message. As a Deep Scope agent, I'm here to help turn ambiguous issues into precise scope documents and map impacted code paths and components.\n\nCould you please provide more context or clarify what you need help with? I'll do my best to assist you. \n\nIf you have an issue you'd like me to help scope, feel free to describe it, and I'll get started! \n\nPlease respond with more details, and I'll provide a structured approach to tackle the problem. \n\nWaiting for your response..."
+}
